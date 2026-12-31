@@ -15,7 +15,7 @@ label{font-weight:600}input,button{font:inherit;width:100%;min-height:50px;borde
 <form id="f" hidden><h1>Английский по шагам</h1><p>Сайт закрыт паролем. На этом устройстве его нужно ввести один раз.</p>
 <div class="c"><label for="p">Пароль</label><input id="p" type="password" autocomplete="current-password" required><label class="s"><input id="v" type="checkbox"> Показать пароль</label><button id="b">Открыть</button><p id="e" role="alert"></p></div></form>
 <script>(() => {
-  const C = {"salt":"+N9svluEaPDLeCci53GXTw==","iter":600000,"bin":"b/dc3946bce284ffb5643d6275.bin"}, $ = i => document.getElementById(i), S = 'eng-key';
+  const C = {"salt":"+N9svluEaPDLeCci53GXTw==","iter":600000,"bin":"b/c30ddec4b2d76e3224ae976d.bin"}, $ = i => document.getElementById(i), S = 'eng-key';
   const sw = navigator.serviceWorker; sw?.register('sw.js').catch(() => {});
   const un = s => Uint8Array.from(atob(s), c => c.charCodeAt()), dec = async (k, u) => {
     const r = await fetch(u); if (!r.ok) throw Error('net'); const b = new Uint8Array(await r.arrayBuffer());
